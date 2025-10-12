@@ -1,0 +1,10 @@
+[Unit]
+Description="Sets Razer dpi to 600 x 600 on session login"
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/bin/set-razer-dpi.sh "Session start/initial login"
+
+[Install]
+WantedBy=graphical-session.target
