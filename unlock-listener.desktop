@@ -1,0 +1,7 @@
+[Desktop Entry]
+Exec=/home/cedar/bin/screen-unlock-listener.sh
+Icon=
+Name=screen-unlock-listener.sh
+Path=
+Terminal=False
+Type=Application
