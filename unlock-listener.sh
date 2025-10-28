@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # NOTE
-# Resuming from screen lock is different thatn resuming from Suspend
+# Resuming from screen lock is different than resuming from Suspend
 # Lock/unlock trigger lives on org.kde.kglobalaccel.Component,member=globalShortcutReleased
 # The other trigger for resuming from suspension lives in PowerManagement
 dbus-monitor --session \
